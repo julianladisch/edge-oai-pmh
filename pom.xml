@@ -47,7 +47,7 @@
     <mod-configuration-client.version>5.9.2</mod-configuration-client.version>
     <edge.common.version>4.9.0</edge.common.version>
     <folio-module-descriptor-validator.version>1.0.0</folio-module-descriptor-validator.version>
-    <vertx-stack-depchain.version>4.5.23</vertx-stack-depchain.version>
+    <vertx-stack-depchain.version>4.5.24</vertx-stack-depchain.version>
     <log4j-bom.version>2.25.3</log4j-bom.version>
     <mockito-core.version>5.15.2</mockito-core.version>
     <rest-assured.version>5.5.1</rest-assured.version>
